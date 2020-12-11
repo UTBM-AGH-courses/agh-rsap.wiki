@@ -1,4 +1,4 @@
-# Report
+
 The goal of this report is to show how the asymetric encryption has been implemented into RSAp.
 
 # User interface
